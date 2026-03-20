@@ -1,0 +1,359 @@
+id,predicted_state,predicted_intensity,confidence,uncertain_flag,what_to_do,when_to_do,personalised_message
+10001,focused,1,0.1715,1,pause,later_today,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — even a brief attempt will make a difference. The best time to try this is sometime today, when you have a quiet moment.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10002,mixed,4,0.1365,1,grounding,now,"Thank you for taking time to check in with yourself today. We'd recommend a quick grounding exercise to reconnect with the present moment — your signals suggest this is worth prioritising. The best time to try this is immediately.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10003,focused,5,0.0514,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — your signals suggest this is worth prioritising. The best time to try this is as soon as possible.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10004,focused,3,0.0875,1,pause,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment. The best time to try this is before you move on with your day.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10005,neutral,1,0.0385,1,pause,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — even a brief attempt will make a difference. The best time to try this is before you move on with your day.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10006,mixed,1,0.0508,1,journaling,later_today,"Thank you for taking time to check in with yourself today. We'd recommend free-form journaling — write whatever comes without judgment — even a brief attempt will make a difference. The best time to try this is sometime today, when you have a quiet moment.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10007,restless,4,0.0113,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10008,calm,3,0.0278,1,journaling,within_15_min,"It's great that you're taking a moment to reflect. We'd recommend a few minutes of unfiltered writing to process what you're feeling. The best time to try this is soon — give yourself 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10009,restless,5,0.2039,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — your signals suggest this is worth prioritising. The best time to try this is as soon as possible.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10010,overwhelmed,2,0.077,1,sound_therapy,later_today,"Thank you for taking time to check in with yourself today. We'd recommend some healing sound — binaural waves, nature sounds, or your favourite calming music — even a brief attempt will make a difference. The best time to try this is sometime today, when you have a quiet moment.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10011,overwhelmed,4,0.0923,1,box_breathing,now,"Thank you for taking time to check in with yourself today. We'd recommend a simple box-breathing exercise (4 counts in → 4 hold → 4 out → 4 hold) — your signals suggest this is worth prioritising. The best time to try this is immediately.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10012,calm,4,0.0138,1,journaling,now,"It's great that you're taking a moment to reflect. We'd recommend a short journaling session to give your thoughts somewhere to land — your signals suggest this is worth prioritising. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10013,mixed,3,0.0361,1,grounding,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend a quick grounding exercise to reconnect with the present moment. The best time to try this is soon — give yourself 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10014,neutral,5,0.0239,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a mindful pause — just stop, breathe, and check in with yourself for 2 minutes — your signals suggest this is worth prioritising. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10015,focused,3,0.1538,1,pause,later_today,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment. The best time to try this is sometime today, when you have a quiet moment.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10016,neutral,1,0.0178,1,pause,later_today,"Thank you for taking time to check in with yourself today. We'd recommend a mindful pause — just stop, breathe, and check in with yourself for 2 minutes — even a brief attempt will make a difference. The best time to try this is later this afternoon when you get a chance.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10017,mixed,4,0.4626,0,grounding,now,"Thank you for taking time to check in with yourself today. We'd recommend gentle sensory grounding — touch something near you, breathe slowly — your signals suggest this is worth prioritising. The best time to try this is straight away."
+10018,mixed,3,0.2608,1,grounding,now,"Thank you for taking time to check in with yourself today. We'd recommend gentle sensory grounding — touch something near you, breathe slowly. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10019,focused,4,0.0657,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10020,calm,4,0.0391,1,journaling,now,"It's great that you're taking a moment to reflect. We'd recommend a few minutes of unfiltered writing to process what you're feeling — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10021,neutral,2,0.011,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — even a brief attempt will make a difference. The best time to try this is immediately.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10022,calm,2,0.4136,1,yoga,later_today,"It's great that you're taking a moment to reflect. We'd recommend mindful movement through simple yoga poses — even a brief attempt will make a difference. The best time to try this is at your own pace — but try to fit it in today.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10023,neutral,4,0.077,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a mindful pause — just stop, breathe, and check in with yourself for 2 minutes — your signals suggest this is worth prioritising. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10024,neutral,5,0.0279,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a mindful pause — just stop, breathe, and check in with yourself for 2 minutes — your signals suggest this is worth prioritising. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10025,focused,4,0.0213,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — your signals suggest this is worth prioritising. The best time to try this is as soon as possible.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10026,restless,3,0.1041,1,pause,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment. The best time to try this is within the next 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10027,mixed,5,0.4117,1,grounding,now,"Thank you for taking time to check in with yourself today. We'd recommend gentle sensory grounding — touch something near you, breathe slowly — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10028,mixed,3,0.2672,1,grounding,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend gentle sensory grounding — touch something near you, breathe slowly. The best time to try this is within the next 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10029,overwhelmed,3,0.1549,1,sound_therapy,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend using sound to ease your mind — even white noise or gentle rain helps. The best time to try this is soon — give yourself 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10030,overwhelmed,1,0.0842,1,pause,later_today,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — even a brief attempt will make a difference. The best time to try this is sometime today, when you have a quiet moment.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10031,focused,1,0.1956,1,pause,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend a mindful pause — just stop, breathe, and check in with yourself for 2 minutes — even a brief attempt will make a difference. The best time to try this is before you move on with your day.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10032,neutral,3,0.0443,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10033,overwhelmed,5,0.0891,1,box_breathing,now,"Thank you for taking time to check in with yourself today. We'd recommend a simple box-breathing exercise (4 counts in → 4 hold → 4 out → 4 hold) — your signals suggest this is worth prioritising. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10034,neutral,1,0.0415,1,pause,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — even a brief attempt will make a difference. The best time to try this is before you move on with your day.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10035,focused,4,0.0122,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — your signals suggest this is worth prioritising. The best time to try this is immediately.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10036,restless,3,0.0286,1,pause,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend a mindful pause — just stop, breathe, and check in with yourself for 2 minutes. The best time to try this is within the next 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10037,overwhelmed,1,0.0375,1,pause,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — even a brief attempt will make a difference. The best time to try this is before you move on with your day.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10038,overwhelmed,2,0.0353,1,sound_therapy,later_today,"Thank you for taking time to check in with yourself today. We'd recommend listening to soothing ambient sound for 10 minutes — even a brief attempt will make a difference. The best time to try this is at your own pace — but try to fit it in today.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10039,mixed,2,0.3509,1,journaling,now,"Thank you for taking time to check in with yourself today. We'd recommend a few minutes of unfiltered writing to process what you're feeling — even a brief attempt will make a difference. The best time to try this is as soon as possible.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10040,mixed,3,0.119,1,grounding,later_today,"Thank you for taking time to check in with yourself today. We'd recommend gentle sensory grounding — touch something near you, breathe slowly. The best time to try this is at your own pace — but try to fit it in today.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10041,overwhelmed,4,0.0307,1,box_breathing,now,"Thank you for taking time to check in with yourself today. We'd recommend a calming box-breath cycle — just 4 repetitions takes under 2 minutes — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10042,neutral,4,0.0479,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — your signals suggest this is worth prioritising. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10043,restless,5,0.0377,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — your signals suggest this is worth prioritising. The best time to try this is immediately.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10044,focused,1,0.0234,1,pause,later_today,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — even a brief attempt will make a difference. The best time to try this is at your own pace — but try to fit it in today.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10045,restless,5,0.3226,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — your signals suggest this is worth prioritising. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10046,focused,2,0.233,1,pause,later_today,"Thank you for taking time to check in with yourself today. We'd recommend a mindful pause — just stop, breathe, and check in with yourself for 2 minutes — even a brief attempt will make a difference. The best time to try this is at your own pace — but try to fit it in today.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10047,focused,5,0.1446,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — your signals suggest this is worth prioritising. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10048,overwhelmed,2,0.0253,1,journaling,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend a short journaling session to give your thoughts somewhere to land — even a brief attempt will make a difference. The best time to try this is soon — give yourself 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10049,restless,3,0.4493,1,pause,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend a mindful pause — just stop, breathe, and check in with yourself for 2 minutes. The best time to try this is within the next 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10050,restless,3,0.0899,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10051,calm,2,0.2052,1,yoga,later_today,"It's great that you're taking a moment to reflect. We'd recommend slow, restorative yoga or gentle stretching — even a brief attempt will make a difference. The best time to try this is sometime today, when you have a quiet moment.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10052,restless,3,0.0665,1,pause,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day. The best time to try this is soon — give yourself 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10053,calm,5,0.3034,1,journaling,now,"It's great that you're taking a moment to reflect. We'd recommend free-form journaling — write whatever comes without judgment — your signals suggest this is worth prioritising. The best time to try this is immediately.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10054,focused,5,0.0172,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a mindful pause — just stop, breathe, and check in with yourself for 2 minutes — your signals suggest this is worth prioritising. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10055,mixed,4,0.4028,1,grounding,now,"Thank you for taking time to check in with yourself today. We'd recommend gentle sensory grounding — touch something near you, breathe slowly — your signals suggest this is worth prioritising. The best time to try this is immediately.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10056,focused,5,0.1069,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — your signals suggest this is worth prioritising. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10057,overwhelmed,3,0.0359,1,sound_therapy,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend using sound to ease your mind — even white noise or gentle rain helps. The best time to try this is within the next 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10058,overwhelmed,3,0.132,1,sound_therapy,later_today,"Thank you for taking time to check in with yourself today. We'd recommend some healing sound — binaural waves, nature sounds, or your favourite calming music. The best time to try this is later this afternoon when you get a chance.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10059,mixed,3,0.0622,1,grounding,now,"Thank you for taking time to check in with yourself today. We'd recommend the 5-4-3-2-1 grounding technique — name 5 things you see, 4 you hear …. The best time to try this is immediately.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10060,mixed,4,0.0328,1,grounding,now,"Thank you for taking time to check in with yourself today. We'd recommend the 5-4-3-2-1 grounding technique — name 5 things you see, 4 you hear … — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10061,calm,5,0.031,1,yoga,now,"It's great that you're taking a moment to reflect. We'd recommend slow, restorative yoga or gentle stretching — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10062,calm,4,0.0372,1,yoga,now,"It's great that you're taking a moment to reflect. We'd recommend a 10-minute yoga flow to reconnect body and breath — your signals suggest this is worth prioritising. The best time to try this is immediately.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10063,restless,2,0.0848,1,pause,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — even a brief attempt will make a difference. The best time to try this is soon — give yourself 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10064,neutral,4,0.0093,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a mindful pause — just stop, breathe, and check in with yourself for 2 minutes — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10065,neutral,5,0.4187,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — your signals suggest this is worth prioritising. The best time to try this is immediately.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10066,restless,1,0.1246,1,pause,later_today,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — even a brief attempt will make a difference. The best time to try this is sometime today, when you have a quiet moment.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10067,restless,2,0.1494,1,pause,later_today,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — even a brief attempt will make a difference. The best time to try this is later this afternoon when you get a chance.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10068,overwhelmed,5,0.233,1,box_breathing,now,"Thank you for taking time to check in with yourself today. We'd recommend a simple box-breathing exercise (4 counts in → 4 hold → 4 out → 4 hold) — your signals suggest this is worth prioritising. The best time to try this is immediately.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10069,neutral,3,0.357,1,pause,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment. The best time to try this is within the next 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10070,restless,1,0.04,1,pause,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — even a brief attempt will make a difference. The best time to try this is soon — give yourself 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10071,mixed,1,0.1376,1,journaling,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend free-form journaling — write whatever comes without judgment — even a brief attempt will make a difference. The best time to try this is within the next 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10072,calm,4,0.0369,1,yoga,now,"It's great that you're taking a moment to reflect. We'd recommend mindful movement through simple yoga poses — your signals suggest this is worth prioritising. The best time to try this is immediately.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10073,restless,5,0.0122,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10074,mixed,1,0.3355,1,journaling,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend free-form journaling — write whatever comes without judgment — even a brief attempt will make a difference. The best time to try this is soon — give yourself 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10075,neutral,5,0.04,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — your signals suggest this is worth prioritising. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10076,mixed,3,0.3055,1,grounding,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend gentle sensory grounding — touch something near you, breathe slowly. The best time to try this is soon — give yourself 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10077,neutral,5,0.3594,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — your signals suggest this is worth prioritising. The best time to try this is as soon as possible.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10078,restless,2,0.1867,1,pause,later_today,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — even a brief attempt will make a difference. The best time to try this is later this afternoon when you get a chance.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10079,restless,4,0.015,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — your signals suggest this is worth prioritising. The best time to try this is as soon as possible.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10080,calm,4,0.042,1,yoga,now,"It's great that you're taking a moment to reflect. We'd recommend slow, restorative yoga or gentle stretching — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10081,restless,5,0.1774,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10082,mixed,2,0.0271,1,journaling,later_today,"Thank you for taking time to check in with yourself today. We'd recommend a few minutes of unfiltered writing to process what you're feeling — even a brief attempt will make a difference. The best time to try this is later this afternoon when you get a chance.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10083,neutral,4,0.0212,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10084,overwhelmed,3,0.4367,1,sound_therapy,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend some healing sound — binaural waves, nature sounds, or your favourite calming music. The best time to try this is soon — give yourself 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10085,restless,1,0.0191,1,pause,later_today,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — even a brief attempt will make a difference. The best time to try this is at your own pace — but try to fit it in today.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10086,neutral,3,0.1284,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a mindful pause — just stop, breathe, and check in with yourself for 2 minutes. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10087,mixed,5,0.2594,1,grounding,now,"Thank you for taking time to check in with yourself today. We'd recommend a quick grounding exercise to reconnect with the present moment — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10088,neutral,5,0.2089,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10089,calm,3,0.4198,1,journaling,within_15_min,"It's great that you're taking a moment to reflect. We'd recommend a few minutes of unfiltered writing to process what you're feeling. The best time to try this is before you move on with your day.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10090,mixed,5,0.3487,1,grounding,now,"Thank you for taking time to check in with yourself today. We'd recommend gentle sensory grounding — touch something near you, breathe slowly — your signals suggest this is worth prioritising. The best time to try this is immediately.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10091,neutral,3,0.3485,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment. The best time to try this is immediately.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10092,overwhelmed,4,0.0596,1,box_breathing,now,"Thank you for taking time to check in with yourself today. We'd recommend a calming box-breath cycle — just 4 repetitions takes under 2 minutes — your signals suggest this is worth prioritising. The best time to try this is as soon as possible.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10093,mixed,3,0.0616,1,grounding,later_today,"Thank you for taking time to check in with yourself today. We'd recommend a quick grounding exercise to reconnect with the present moment. The best time to try this is at your own pace — but try to fit it in today.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10094,mixed,5,0.0672,1,grounding,now,"Thank you for taking time to check in with yourself today. We'd recommend gentle sensory grounding — touch something near you, breathe slowly — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10095,overwhelmed,3,0.014,1,sound_therapy,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend listening to soothing ambient sound for 10 minutes. The best time to try this is before you move on with your day.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10096,focused,4,0.0474,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10097,mixed,3,0.3719,1,grounding,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend a quick grounding exercise to reconnect with the present moment. The best time to try this is soon — give yourself 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10098,overwhelmed,2,0.1292,1,sound_therapy,now,"Thank you for taking time to check in with yourself today. We'd recommend some healing sound — binaural waves, nature sounds, or your favourite calming music — even a brief attempt will make a difference. The best time to try this is immediately.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10099,mixed,4,0.0605,1,grounding,now,"Thank you for taking time to check in with yourself today. We'd recommend a quick grounding exercise to reconnect with the present moment — your signals suggest this is worth prioritising. The best time to try this is as soon as possible.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10100,mixed,4,0.1642,1,grounding,now,"Thank you for taking time to check in with yourself today. We'd recommend the 5-4-3-2-1 grounding technique — name 5 things you see, 4 you hear … — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10101,neutral,4,0.0358,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — your signals suggest this is worth prioritising. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10102,overwhelmed,2,0.1049,1,sound_therapy,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend using sound to ease your mind — even white noise or gentle rain helps — even a brief attempt will make a difference. The best time to try this is within the next 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10103,calm,4,0.1917,1,journaling,now,"It's great that you're taking a moment to reflect. We'd recommend a few minutes of unfiltered writing to process what you're feeling — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10104,mixed,1,0.1817,1,journaling,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend free-form journaling — write whatever comes without judgment — even a brief attempt will make a difference. The best time to try this is soon — give yourself 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10105,focused,5,0.0132,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a mindful pause — just stop, breathe, and check in with yourself for 2 minutes — your signals suggest this is worth prioritising. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10106,neutral,2,0.0624,1,pause,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — even a brief attempt will make a difference. The best time to try this is before you move on with your day.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10107,overwhelmed,4,0.0475,1,box_breathing,now,"Thank you for taking time to check in with yourself today. We'd recommend a calming box-breath cycle — just 4 repetitions takes under 2 minutes — your signals suggest this is worth prioritising. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10108,mixed,5,0.1319,1,grounding,now,"Thank you for taking time to check in with yourself today. We'd recommend the 5-4-3-2-1 grounding technique — name 5 things you see, 4 you hear … — your signals suggest this is worth prioritising. The best time to try this is as soon as possible.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10109,neutral,3,0.0627,1,pause,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment. The best time to try this is before you move on with your day.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10110,calm,1,0.0279,1,journaling,within_15_min,"It's great that you're taking a moment to reflect. We'd recommend a few minutes of unfiltered writing to process what you're feeling — even a brief attempt will make a difference. The best time to try this is soon — give yourself 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10111,mixed,5,0.3461,1,grounding,now,"Thank you for taking time to check in with yourself today. We'd recommend the 5-4-3-2-1 grounding technique — name 5 things you see, 4 you hear … — your signals suggest this is worth prioritising. The best time to try this is straight away.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10112,mixed,3,0.2845,1,grounding,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend the 5-4-3-2-1 grounding technique — name 5 things you see, 4 you hear …. The best time to try this is before you move on with your day.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10113,calm,3,0.3773,1,journaling,within_15_min,"It's great that you're taking a moment to reflect. We'd recommend a few minutes of unfiltered writing to process what you're feeling. The best time to try this is soon — give yourself 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10114,neutral,3,0.0368,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day. The best time to try this is as soon as possible.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10115,calm,3,0.3232,1,yoga,tomorrow_morning,"It's great that you're taking a moment to reflect. We'd recommend slow, restorative yoga or gentle stretching. The best time to try this is in the morning when your energy is freshest.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10116,overwhelmed,3,0.1712,1,sound_therapy,within_15_min,"Thank you for taking time to check in with yourself today. We'd recommend using sound to ease your mind — even white noise or gentle rain helps. The best time to try this is soon — give yourself 15 minutes.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10117,neutral,5,0.1872,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment — your signals suggest this is worth prioritising. The best time to try this is immediately.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10118,focused,2,0.0198,1,pause,later_today,"Thank you for taking time to check in with yourself today. We'd recommend a moment of stillness before you continue your day — even a brief attempt will make a difference. The best time to try this is at your own pace — but try to fit it in today.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10119,mixed,5,0.1393,1,grounding,now,"Thank you for taking time to check in with yourself today. We'd recommend the 5-4-3-2-1 grounding technique — name 5 things you see, 4 you hear … — your signals suggest this is worth prioritising. The best time to try this is right now.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
+10120,restless,3,0.2288,1,pause,now,"Thank you for taking time to check in with yourself today. We'd recommend stepping away from whatever you're doing for a brief, quiet moment. The best time to try this is as soon as possible.
+
+*Note: Your input had some complexity or limited detail, so this suggestion is based on a partial read. If it doesn't resonate, trust your own sense of what you need right now.*"
